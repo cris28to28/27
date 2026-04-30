@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<button onclick="gen()">Quote</button>
+<p id="q"></p>
+
+<script>
+let arr=["Stay hungry","Keep going","Never give up"];
+function gen(){
+  q.innerText=arr[Math.floor(Math.random()*arr.length)];
+}
+</script>
+</body>
+</html>
